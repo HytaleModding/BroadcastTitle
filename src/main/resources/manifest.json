@@ -1,0 +1,19 @@
+{
+  "Group": "dev.hytalemodding",
+  "Name": "BroadcastPlugin",
+  "Version": "1.0.0",
+  "Description": "Broadcast a title to all of your players",
+  "Authors": [
+    {
+      "Name": "Neil Revin",
+      "Email": "neil@hytalemodding.dev",
+      "Url": "https://itsneil.dev"
+    }
+  ],
+  "Website": "https://hytalemodding.dev",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "dev.hytalemodding.Main"
+}
